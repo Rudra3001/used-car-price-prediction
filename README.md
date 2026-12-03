@@ -80,7 +80,7 @@ python app.py
 Open your browser at `http://localhost:7860`.
 
 ### 3. Standalone Static Web App (Local)
-Open `index.html` directly in any web browser for instant client-side prediction without a Python server.
+Open `index.html` directly in any web browser for instant client-side prediction .
 
 ---
 
